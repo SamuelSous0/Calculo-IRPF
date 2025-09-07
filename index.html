@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mother">
+        <h1 class="faixa_azul">Simulação de Alíquota Efetiva</h1>
+
+        <div class="child">
+<label for="">Ano-Calendário</label>
+                <select name="Ano-Calendario" id="Ano-Calendario">
+                <option value="2025">2025</option>
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+                <option value="2022">2022</option>
+                <option value="2021">2021</option>
+                <option value="2020">2020</option>
+                <option value="2019">2019</option>
+                <option value="2018">2018</option>
+                <option value="2017">2017</option>
+                <option value="2016">2016</option>
+            </select>
+        </div>
+        <div class="child">
+<label for="">Mês</label>
+             <select name="Mes" id="Mes">
+                <option value="jan">Janeiro</option>
+                <option value="fev">Fevereiro</option>
+                <option value="mar">Março</option>
+                <option value="abr">Abril</option>
+                <option value="mai">Maio</option>
+                <option value="jun">Junho</option>
+                <option value="jul">Julho</option>
+                <option value="ago">Agosto</option>
+                <option value="set">Setembro</option>
+                <option value="out">Outubro</option>
+                <option value="nov">Novembro</option>
+                <option value="dez">Dezembro</option>
+            </select>
+        </div>
+        <div class="child">
+            <label for="">1. Rendimento Tributáveis</label>
+            <input type="number" placeholder="0,00" id="rendimentos">
+        </div>
+         <div class="child">
+            <h5>2. Deduções</h5>
+            <div id="res1">a</div>
+        </div>
+         <div class="child">
+            <h5>3. Base de cálculo (1 - 2)</h5>
+            <div id="res2"></div>
+        </div>
+         <div class="child">
+            <h5>4. Imposto</h5>
+            <div id="res3"></div>
+        </div>
+         <div class="child">
+            <p></p>        
+</div>
+
+        <div class="div_button">
+            <button class="add" onclick="atualizarResultados()">Calcular</button>
+            <button class="add" onclick="limpar()">Limpar</button>
+        </div>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
